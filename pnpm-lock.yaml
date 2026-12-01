@@ -55,8 +55,8 @@ importers:
         specifier: 26.6.11
         version: 26.6.11
       autoprefixer:
-        specifier: 10.7.0
-        version: 10.7.0(postcss@8.5.34)
+        specifier: 10.7.1
+        version: 10.7.1(postcss@8.5.34)
       eslint:
         specifier: 10.15.0
         version: 10.15.0
@@ -732,8 +732,8 @@ packages:
   ajv@6.15.0:
     resolution: {integrity: sha512-fgFx7Hfoq60ytK2c7DhnF8jIvzYgOMxfugjLOSMHjLIPgenqa7S7oaagATUq99mV6IYvN2tRmC0wnTYX6iPbMw==}
 
-  autoprefixer@10.7.0:
-    resolution: {integrity: sha512-M4rWhYFPp8YSAfqLDT/wRN9trfe/Z/aZLPxrLQJUQRTPrChss2T+hmgaV5770J52bLuGOMzt6Hjl8tEb6YWv5Q==}
+  autoprefixer@10.7.1:
+    resolution: {integrity: sha512-31gytPEDUG/d6BMWYKP32EyyLmA0fxcR1sRuLsaOXrxq4qNVFcRLx9SUuWRqqoNzpynlxcyDHvCuOMjnWNJ9mQ==}
     engines: {node: ^10 || ^12 || >=14}
     hasBin: true
     peerDependencies:
@@ -2108,7 +2108,7 @@ snapshots:
       json-schema-traverse: 0.4.1
       uri-js: 4.4.1
 
-  autoprefixer@10.7.0(postcss@8.5.34):
+  autoprefixer@10.7.1(postcss@8.5.34):
     dependencies:
       browserslist: 4.29.6
       caniuse-lite: 1.0.30001828
@@ -2643,7 +2643,7 @@ snapshots:
       '@csstools/postcss-text-decoration-shorthand': 5.0.8(postcss@8.5.34)
       '@csstools/postcss-trigonometric-functions': 5.0.10(postcss@8.5.34)
       '@csstools/postcss-unset-value': 5.0.0(postcss@8.5.34)
-      autoprefixer: 10.7.0(postcss@8.5.34)
+      autoprefixer: 10.7.1(postcss@8.5.34)
       browserslist: 4.29.6
       css-blank-pseudo: 8.0.2(postcss@8.5.34)
       css-has-pseudo: 8.0.2(postcss@8.5.34)
