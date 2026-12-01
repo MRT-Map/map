@@ -29,7 +29,7 @@
     "@types/leaflet": "1.9.23",
     "@types/node": "26.6.11",
     "autoprefixer": "10.7.1",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.9",
     "fs-extra": "11.4.1",
     "globals": "17.14.0",
