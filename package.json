@@ -32,7 +32,7 @@
     "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.9",
     "fs-extra": "11.4.1",
-    "globals": "17.14.0",
+    "globals": "17.15.0",
     "postcss": "8.5.34",
     "postcss-preset-env": "11.6.3",
     "prettier": "3.10.1",
