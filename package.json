@@ -36,6 +36,6 @@
     "postcss": "8.5.34",
     "postcss-preset-env": "11.6.3",
     "prettier": "3.10.1",
-    "vite": "8.4.0"
+    "vite": "8.4.1"
   }
 }
