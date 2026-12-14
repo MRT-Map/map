@@ -12,8 +12,8 @@ importers:
         specifier: 7.3.1
         version: 7.3.1
       '@geoman-io/leaflet-geoman-free':
-        specifier: 2.20.8
-        version: 2.20.8(leaflet@1.9.4)
+        specifier: 2.20.9
+        version: 2.20.9(leaflet@1.9.4)
       geojson:
         specifier: 0.5.0
         version: 0.5.0
@@ -502,8 +502,8 @@ packages:
     resolution: {integrity: sha512-wmglKKPDIkgV3aWlZzWECCPoGIkYCulzBwxG9+w7rc5BGapZ6cPMpoPOT8k36J0Ni7PPX6c/rsoMWfS4d1MUMg==}
     engines: {node: '>=6'}
 
-  '@geoman-io/leaflet-geoman-free@2.20.8':
-    resolution: {integrity: sha512-LpfdCCwey3ptooujkke3PfI/eVBvJx1I7T0xx3qDnzi49/PDi+yK20gNEp/trfspuTodXtyL69PuecvlOKWtbw==}
+  '@geoman-io/leaflet-geoman-free@2.20.9':
+    resolution: {integrity: sha512-nhzRfEulcgDSYyZY3PyUCqjAJGBPHS/CjIJcbIJnZUPfRXUkKbVIJvEcW3HZ7mdKbzD+vDRWAL+Rugy0xYF7Mg==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
       leaflet: ^1.2.0
@@ -1860,7 +1860,7 @@ snapshots:
 
   '@fortawesome/fontawesome-free@7.3.1': {}
 
-  '@geoman-io/leaflet-geoman-free@2.20.8(leaflet@1.9.4)':
+  '@geoman-io/leaflet-geoman-free@2.20.9(leaflet@1.9.4)':
     dependencies:
       '@turf/boolean-contains': 7.5.1
       '@turf/kinks': 7.5.1
